@@ -37,7 +37,7 @@ python seed.py                   # Optional: pre-seeds SQLite + Hindsight banks
 uvicorn app:app --reload --port 8000
 ```
 
-Open **https://directions-nail-thorough-accompanying.trycloudflare.com/** in your browser.
+Open **https://ledgerify.onrender.com/** in your browser.
 
 > **Note:** Even before adding API keys, the website works immediately in **Local Demo Mode** using a built-in behavioral reasoning fallback. Once you add your `HINDSIGHT_API_KEY` and `GROQ_API_KEY` (either in `.env` or via the **Connect API Keys** button in the top bar), it switches seamlessly to **Live: Hindsight + Groq**.
 
