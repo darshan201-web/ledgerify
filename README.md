@@ -43,7 +43,7 @@ Open **https://ledgerify.onrender.com/** in your browser.
 
 ---
 
-## 3-Minute Hackathon Demo Flow
+## 3-Minute Demo Flow
 1. **Chase First Today**: Point out the prioritized queue ranked by overdue amount, days overdue, and dispute risk.
 2. **Memory OFF vs ON**: Select **Sri Balaji Traders (`₹1,80,000` overdue)**. Toggle Hindsight Memory **OFF** to show a generic email, then toggle **ON** to show why it recommends a friendly morning phone call and warns against firm emails.
 3. **Live Learning (`retain`)**: Click **+ Demo GST Note** (or type `"Ramesh says the GST number on INV-2041 is wrong"`), click **Save & Retain to Memory**, and watch the drafted message immediately prioritize sending the corrected GST invoice first.
